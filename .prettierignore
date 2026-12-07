@@ -1,0 +1,5 @@
+node_modules
+scripts
+scripts_files
+Dota2SDK
+*.d.ts

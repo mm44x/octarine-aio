@@ -1,0 +1,11 @@
+{
+	"Log match events": "记录比赛事件",
+	"Writes the start and the end of a match and every hero that appears to the console": "将比赛的开始、结束以及出现的每个英雄写入控制台",
+	"Screen panel": "屏幕面板",
+	"Shows the match time and your hero's health in the top left corner": "在左上角显示比赛时间和你的英雄的生命值",
+	"World marker": "世界标记",
+	"Marker color": "标记颜色",
+	"Draws a health ring above every visible hero": "在每个可见英雄头顶绘制生命环",
+	"Auto Phase Boots": "自动相位鞋",
+	"Uses Phase Boots whenever your hero is moving": "在英雄移动时使用相位鞋"
+}

@@ -1,0 +1,11 @@
+{
+	"Log match events": "Журнал событий матча",
+	"Writes the start and the end of a match and every hero that appears to the console": "Пишет в консоль начало и конец матча и каждого появившегося героя",
+	"Screen panel": "Панель на экране",
+	"Shows the match time and your hero's health in the top left corner": "Показывает время матча и здоровье вашего героя в левом верхнем углу",
+	"World marker": "Метка в мире",
+	"Marker color": "Цвет метки",
+	"Draws a health ring above every visible hero": "Рисует кольцо здоровья над каждым видимым героем",
+	"Auto Phase Boots": "Авто Phase Boots",
+	"Uses Phase Boots whenever your hero is moving": "Применяет Phase Boots, пока ваш герой идёт"
+}
