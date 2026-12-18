@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"created": "2026-12-07T05:37:47Z",
+	"template": {
+		"url": "https://github.com/octarine-public/script-template@master",
+		"commit": "0fffb36c08d57c58266063529b3965c4169d5be9"
+	},
+	"sdk": {
+		"url": "https://github.com/octarine-public/Dota2SDK",
+		"commit": "a1cbb416548f6ddd93191835d7e95b6ad86befb5",
+		"dir": "Dota2SDK"
+	},
+	"game": "dota2",
+	"package": "mm44x-aio",
+	"features": [
+		"lifecycle",
+		"screen-panel",
+		"world-marker",
+		"item-cast"
+	],
+	"license": "MIT",
+	"packageManager": "npm",
+	"tools": [
+		"codex"
+	],
+	"values": {
+		"author": "mr.fr0g_",
+		"description": "",
+		"gameId": "dota2",
+		"gameTitle": "Dota 2",
+		"license": "MIT",
+		"menuTab": "Utility",
+		"packageManager": "npm",
+		"packageName": "mm44x-aio",
+		"repositoryUrl": "",
+		"scriptName": "mm44x AIO",
+		"sdkDir": "Dota2SDK",
+		"year": "2026"
+	},
+	"files": {
+		".agents/skills/octarine-assets/SKILL.md": "sha256:ce001c4a1093a7f70bb8302ce42c862275ed7015b9d2d136195e425fb7c5cdf0",
+		".agents/skills/octarine-assistant/SKILL.md": "sha256:b6af7018fd38c51efd031586d767e41bb1966589a1750d4b47f244086cf9a346",
+		".agents/skills/octarine-dev-loop/SKILL.md": "sha256:2f2ccb5047e9fa984f929ebe84c55b67018c756b843d57793b213104a22df00a",
+		".agents/skills/octarine-drawing/SKILL.md": "sha256:987d084ac634cd3f24ecf125da887e32b89becc6fbd6e0d6f5b6b32347e559ef",
+		".agents/skills/octarine-events/SKILL.md": "sha256:ff5472d97e585432385d222fd6920200e24f925d723c8860fd784a4b105933a4",
+		".agents/skills/octarine-menu/SKILL.md": "sha256:1d8cefd12ad85c680229172d1627ff3f2f9301decdb7ac4bf3481f1e924a2eac",
+		".agents/skills/octarine-orders/SKILL.md": "sha256:a105f5e80c7b90cdba5ea85401df29494a1950a53696cd275d142536e1ffad51",
+		".agents/skills/octarine-performance/SKILL.md": "sha256:2d87836f2c6b8c48d8b874ea31faf7916016c152b4943ad6022a67058de47476",
+		".agents/skills/octarine-sdk-surface/SKILL.md": "sha256:d55c801f9892f478c9f0fe2b8b15e2b0a69fb90ff2323531281479ed14b95471",
+		".editorconfig": "sha256:adfe342007e99fff94b5dd31dddae845b84d7aabb993578d2a32e217351b13b7",
+		".gitignore": "sha256:8bbd25f66caaecee5b730d03f62b8797f05c143e0d8b40fe5fb6e66ba0765edd",
+		".ignore": "sha256:d1904d86d13d9fd8d2a5f763bc5a041c752d01a3f4c7a00c49b995ddf906634b",
+		".madgerc": "sha256:b0613b6b6c2b19a36f9e2025134f2f3721b33be95668e18e50dfee3f824d2e4b",
+		".prettierignore": "sha256:79803f988ff094f2090fe830a7b614a5fb237cdd901d727aa54d9af08260eb04",
+		".prettierrc.json": "sha256:26cd02602df8789edf2636486d478aaa29f450190619e8122090a967dc2beb7b",
+		".vscode/extensions.json": "sha256:991084f451ce62ba47d09445fbcf7e0c26ac331491cb7e73a00575b0ee022db2",
+		".vscode/settings.json": "sha256:1c5230273e8491fa69e1594dfa7f3055031c9101bde602e74ef3cff7ac50cd61",
+		".vscode/tasks.json": "sha256:5e2a550ee576b812501f63b5b0a800a5817138cec6f7c8727ce62df10c3b2144",
+		"AGENTS.md": "sha256:31bf2fd058f28d1f9e173409e0d28f71ea3a39c258e0922e3dceaa8c1abee142",
+		"LICENSE": "sha256:43f6de55bd66e5f1a6d5b8712fa98e0b9bf02d71c93683b3bcbdd04d5253e572",
+		"README.md": "sha256:c90db387794f2a469e3837233bbbaf707b60c2554541971fd93e1ac9bea92776",
+		"eslint.config.mjs": "sha256:171db4aeb77620cf98806079257b1f4b7db210092f72f17f25c8b4093022666c",
+		"index.ts": "sha256:64a37da3615d1ebf525cb55c4b94a483eff8388da24dba82b838340d306c8d8d",
+		"package.json": "sha256:a554c8372fbcbe9eb35cfb27ff6e015f33349ec4099a3dbebbfe6f086d4d2892",
+		"scripts_files/translations/cn.json": "sha256:e51c64c86412f46f4bc7e18da185037fe1f1b06fd88501efc441b33564739eb3",
+		"scripts_files/translations/en.json": "sha256:ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+		"scripts_files/translations/ru.json": "sha256:29af5deee3039d89626296d35e3bc589c06503132cb7f8f7ee64c97433207e49",
+		"src/features/item-cast.ts": "sha256:3e3cf273ea117e21b9bdf1e63208d189a3482297eb5ab7529da323310fbf070d",
+		"src/features/lifecycle.ts": "sha256:af9502a9ea4e6d7bebbf28df40f592a5285ba7dff963e5dddbcee07a6a7110e5",
+		"src/features/screen-panel.ts": "sha256:07e7d2567bdbabed9322cd4da29ef344ee42e08aa97ef620b4991af13f2ee77a",
+		"src/features/world-marker.ts": "sha256:6d440b495f9a99036cac01a96f35001ccffd7f76cd6ca100c28e1d97eec0df33",
+		"src/index.ts": "sha256:20bf3b0bcd40a0ce46b00eff6649103429c2f71ac0be2d1d59f9b50985d47617",
+		"src/menu.ts": "sha256:c34f49647983f2851dffb3ae443235a6ba88b409fc87a744fc556e044d7d73eb",
+		"src/translations.ts": "sha256:859ad6968413583fa05359c9b2f61a189c01eb779239f388a7ac2ea13d0a22c5",
+		"tools/check-bundle.cjs": "sha256:95151b148cd910b9f1cbb2e83f4321664be98fd0a3d6661a7527d76ccf29e6d7",
+		"tsconfig.json": "sha256:509e29bd5c9f3b2b254a80df19e74faf5e3b3f48f58e75e5c55dde51981ec85c"
+	}
+}
